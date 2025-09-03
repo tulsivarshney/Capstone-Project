@@ -1,0 +1,6 @@
+stepDefinitions\GiftCardSteps.class
+stepDefinitions\LoginSteps.class
+stepDefinitions\MovieSteps.class
+stepDefinitions\HomePageSteps.class
+hooks\Hooks.class
+runners\TestRunners.class

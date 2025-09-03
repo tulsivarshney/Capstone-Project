@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="154.769" tests="11" skipped="0" failures="0" errors="0" timestamp="2025-08-31T19:43:59.114293800Z">
+<testcase classname="Gift Card Module" name="Navigate to the Gift Card section and validate Check Gift Card Balance icon - #1.1" time="9.669">
+<system-out><![CDATA[
+Given User is on home page and select city "Kolkata"........................passed
+When User navigate to the gift card section.................................passed
+Then User should see the "Check Gift Card Balance" icon displayed...........passed
+]]></system-out>
+</testcase>
+<testcase classname="Gift Card Module" name="Validate error message for invalid gift card voucher - #1.1" time="10.737">
+<system-out><![CDATA[
+Given User is on home page and select city "Kolkata"........................passed
+When User navigate to the gift card section.................................passed
+When User click on the "Check Gift Card Balance" icon.......................passed
+And User enter an invalid voucher code "XYZ1234BC"..........................passed
+And User click on the "Check Balance" button................................passed
+Then User should see an error message "Please verify input".................passed
+]]></system-out>
+</testcase>
+<testcase classname="City Search Module" name="Search for a valid city name" time="9.063">
+<system-out><![CDATA[
+Given User is on the city selection page....................................passed
+When I search for city "Kolkata"............................................passed
+Then I should see "Kolkata" in the search results...........................passed
+And verify dropdown text should be "Kolkata"................................passed
+]]></system-out>
+</testcase>
+<testcase classname="City Search Module" name="Search for an invalid city name" time="10.591">
+<system-out><![CDATA[
+Given User is on the city selection page....................................passed
+When I search for city "Atlantis"...........................................passed
+Then I should see an error message here "No results found.".................passed
+]]></system-out>
+</testcase>
+<testcase classname="City Search Module" name="Select city by choosing a city icon" time="13.277">
+<system-out><![CDATA[
+Given User is on the city selection page....................................passed
+When I select the city icon "Chennai".......................................passed
+Then verify dropdown text should be "Chennai"...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="City Search Module" name="View all cities and validate additional city names" time="18.086">
+<system-out><![CDATA[
+Given User is on the city selection page....................................passed
+When I click on "View All Cities"...........................................passed
+Then I should see city names like "Nagpur" and "Bhubaneswar"................passed
+And verify "Nagpur" and "Bhubaneswar" should not be in popular cities.......passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to BookMyShow" name="Valid login with mobile and OTP - #1.1" time="12.405">
+<system-out><![CDATA[
+Given User is on home page and select city "Kolkata"........................passed
+When User is on Login Page..................................................passed
+And User enters mobile number "6297458251"..................................passed
+And Clicks on Continue......................................................passed
+Then Verify Otp page........................................................passed
+And back to login page......................................................passed
+And close popup.............................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to BookMyShow" name="Invalid login with mobile - #1.1" time="12.86">
+<system-out><![CDATA[
+Given User is on home page and select city "Kolkata"........................passed
+When User is on Login Page..................................................passed
+And User enters mobile number "12345678"....................................passed
+Then Verify message "Invalid mobile number".................................passed
+And close popup.............................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to BookMyShow" name="Verify all login UI elements are functional and visible - #1.1" time="25.734">
+<system-out><![CDATA[
+Given User is on home page and select city "Kolkata"........................passed
+When User is on Login Page..................................................passed
+Then Verify that mobile number field is visible.............................passed
+And Verify that Continue button is not visible..............................passed
+When User enters mobile number "12345345"...................................passed
+Then verify continue button is visible but should disable...................passed
+When User enters mobile number "6297458251".................................passed
+Then Verify continue button should enabled..................................passed
+And close popup.............................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Movie Search Modulein BookMyShow" name="Select any movie from recommended movies and validate movie details" time="10.105">
+<system-out><![CDATA[
+Given User is on home page and select city "Kolkata"........................passed
+When I select a random movie from the Recommended Movies section............passed
+Then I should see the movie details page....................................passed
+And the movie name should be displayed......................................passed
+And the movie poster should be visible......................................passed
+And the booking option should be available..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Movie Search Modulein BookMyShow" name="Navigate to upcoming movies and validate &quot;In Cinemas Near You&quot; link" time="22.132">
+<system-out><![CDATA[
+Given User is on home page and select city "Kolkata"........................passed
+When I click on the Movies tab..............................................passed
+And I click on the "Explore Upcoming Movies" link...........................passed
+Then I should see the "In Cinemas Near You" link displayed..................passed
+]]></system-out>
+</testcase>
+</testsuite>
